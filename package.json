@@ -1,0 +1,28 @@
+{
+  "name": "instabids-realtor-inspector-starter-nextjs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MIT Next.js + Tailwind CSS starter for Realtors and home inspectors combining Open Home Quote Standard (OHQS v1) repair scope sheets, keyless material calculators, and .gov permit-lookup links.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@instabids/home-calculators": "^1.0.2",
+    "@ohqs/schema": "https://github.com/instabids/open-home-quote-standard/releases/download/v1.0.0/ohqs-schema-1.0.0.tgz",
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.0",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.0"
+  }
+}

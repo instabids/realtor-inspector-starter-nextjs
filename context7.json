@@ -1,0 +1,10 @@
+{
+  "projectTitle": "InstaBids Realtor & Inspector Starter (Next.js)",
+  "description": "MIT Next.js + Tailwind CSS inspection-to-scope portal pre-wired with @ohqs/schema bilingual forms, @instabids/home-calculators, and neutral .gov permit-lookup links.",
+  "folders": ["src"],
+  "rules": [
+    "Default calculator attribution to credit=\"off\"; optional visible credit must stay neutral with rel=\"nofollow\".",
+    "Never invent repair prices, local permit exemptions, or contractor credential claims.",
+    "Keep homeowner personal details out of exported scope fixtures."
+  ]
+}
